@@ -1,0 +1,297 @@
+[
+ {
+  "id": "1.1.1.shots.1/0",
+  "speaker": "PIC",
+  "text": "Good morning! Welcome. You must be new here."
+ },
+ {
+  "id": "1.1.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Introduce yourself."
+ },
+ {
+  "id": "1.1.2/askName.0",
+  "speaker": "PIC",
+  "text": "Sorry, what is your name?"
+ },
+ {
+  "id": "1.1.2/askJob.0",
+  "speaker": "PIC",
+  "text": "What will you be doing here?"
+ },
+ {
+  "id": "1.1.3/intro.0",
+  "speaker": "PIC",
+  "text": "Here is your badge."
+ },
+ {
+  "id": "1.1.3/intro.1",
+  "speaker": "Narrator",
+  "text": "You do not know their name yet. Ask."
+ },
+ {
+  "id": "1.1.3/reply.0",
+  "speaker": "PIC",
+  "text": "I am Sam. I look after this work area."
+ },
+ {
+  "id": "1.1.4/intro.0",
+  "speaker": "PIC",
+  "text": "Take a walk around the workplace. Take photos of any signs you see. Come back to me when you are done."
+ },
+ {
+  "id": "1.2.1/intro.0",
+  "speaker": "Narrator",
+  "text": "Look around the workplace. Move the camera over a sign and take a photo. Make sure the whole sign is inside the frame."
+ },
+ {
+  "id": "1.2.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Look for signs at the entrance."
+ },
+ {
+  "id": "1.2.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Now look around the corridor."
+ },
+ {
+  "id": "1.2.4/intro.0",
+  "speaker": "Narrator",
+  "text": "Look for signs in the pantry."
+ },
+ {
+  "id": "1.2.5/intro.0",
+  "speaker": "Narrator",
+  "text": "Look around the meeting room."
+ },
+ {
+  "id": "1.2.6/guess.0",
+  "speaker": "Narrator",
+  "text": "How many signs did you photograph?"
+ },
+ {
+  "id": "1.2.6/check.0",
+  "speaker": "Narrator",
+  "text": "Let us check."
+ },
+ {
+  "id": "1.2.6/predict.0",
+  "speaker": "Narrator",
+  "text": "Why do you think workplaces have so many signs?"
+ },
+ {
+  "id": "1.3.1/intro.0",
+  "speaker": "Narrator",
+  "text": "You have seen many signs. Let us find out why workplaces need them. Read the paragraph quickly. Then look at the list of signs."
+ },
+ {
+  "id": "1.3.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Use what you read to answer these questions."
+ },
+ {
+  "id": "1.3.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at each photograph. Drag it to the correct group."
+ },
+ {
+  "id": "1.3.4a/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the signs in each group. Choose their colour, shape and meaning."
+ },
+ {
+  "id": "1.3.4b/intro.0",
+  "speaker": "Narrator",
+  "text": "It’s time for a challenge! Can you repair all five signs? Look carefully and choose the correct option."
+ },
+ {
+  "id": "1.3.4c/intro.0",
+  "speaker": "Narrator",
+  "text": "You don’t always need to read the words to understand a sign. Look at its colour, shape and picture. Together, they help you understand its message."
+ },
+ {
+  "id": "1.3.5a/intro.0",
+  "speaker": "Narrator",
+  "text": "You have made a code card. Read about the colours and shapes of safety signs to check it."
+ },
+ {
+  "id": "1.3.5b/q1.0",
+  "speaker": "Narrator",
+  "text": "Both signs use red. Do they mean the same thing?"
+ },
+ {
+  "id": "1.3.5b/q2.0",
+  "speaker": "Narrator",
+  "text": "Now look at this new sign. How can you work out what to do without reading its words?"
+ },
+ {
+  "id": "1.4.1/intro.0",
+  "speaker": "Narrator",
+  "text": "The sign maker has sent three new signs. Some have mistakes. Look at each sign, check its message and fix it if needed."
+ },
+ {
+  "id": "1.4.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the sign. Do its colour and shape match the message?"
+ },
+ {
+  "id": "1.4.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Check the next sign. Does it warn you about possible danger?"
+ },
+ {
+  "id": "1.4.4/intro.0",
+  "speaker": "Narrator",
+  "text": "Does this sign need fixing, or is it already correct?"
+ },
+ {
+  "id": "1.4.5/intro.0",
+  "speaker": "Narrator",
+  "text": "Well done! You have checked all three signs. Their colours, shapes and pictures now match their messages."
+ },
+ {
+  "id": "1.5.1/intro.0",
+  "speaker": "Narrator",
+  "text": "Why do signs use pictures instead of only words? Think about it and read the passage."
+ },
+ {
+  "id": "1.5.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Find and highlight the sentence that explains why signs use pictures."
+ },
+ {
+  "id": "1.5.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the table. Which colour has two different meanings?"
+ },
+ {
+  "id": "1.5.4/intro.0",
+  "speaker": "Cousin",
+  "text": "I am coming to see you on Saturday. I cannot read English signs. How will I understand them?"
+ },
+ {
+  "id": "1.5.4/intro.1",
+  "speaker": "Narrator",
+  "text": "Reply to your cousin in one sentence."
+ },
+ {
+  "id": "1.5.4/thanks.0",
+  "speaker": "Cousin",
+  "text": "Thank you!"
+ },
+ {
+  "id": "1.6.1/intro.0",
+  "speaker": "Narrator",
+  "text": "You want to go outside. Read the signs carefully. Which sign shows you the way out?"
+ },
+ {
+  "id": "1.6.2/intro.0",
+  "speaker": "Narrator",
+  "text": "You need to put this box down. Where should you put it?"
+ },
+ {
+  "id": "1.6.3/intro.0",
+  "speaker": "Narrator",
+  "text": "The floor looks dry, but there is a warning sign. What should you do?"
+ },
+ {
+  "id": "1.6.4/intro.0",
+  "speaker": "Narrator",
+  "text": "You have not seen this sign before. Look at its colour, shape and picture. What do you think it means?"
+ },
+ {
+  "id": "1.6.5/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the picture, the word and the place. What do you think ‘flammable’ means?"
+ },
+ {
+  "id": "1.7.1.shots.0/0",
+  "speaker": "PIC",
+  "text": "You are back! How was your walk? What did you see?"
+ },
+ {
+  "id": "1.7.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Tell the person in charge about two things you saw and where you saw them."
+ },
+ {
+  "id": "1.7.3/where.0",
+  "speaker": "PIC",
+  "text": "Where was that?"
+ },
+ {
+  "id": "1.7.3/more.0",
+  "speaker": "PIC",
+  "text": "Good. Anything else?"
+ },
+ {
+  "id": "1.7.3/model.0",
+  "speaker": "PIC",
+  "text": "I saw a first-aid box in the pantry and a fire exit in the meeting room."
+ },
+ {
+  "id": "1.8.1/introDirect.0",
+  "speaker": "Narrator",
+  "text": "Saturday. Your cousin is visiting. They cannot read English signs. You meet them at the railway station."
+ },
+ {
+  "id": "1.8.1/intro.0",
+  "speaker": "Narrator",
+  "text": "You are at the railway station with your cousin."
+ },
+ {
+  "id": "1.8.1/intro.1",
+  "speaker": "Cousin",
+  "text": "We can go this way. It is quicker!"
+ },
+ {
+  "id": "1.8.1/intro.2",
+  "speaker": "Narrator",
+  "text": "Stop your cousin and explain what the sign means."
+ },
+ {
+  "id": "1.8.1/why.0",
+  "speaker": "Cousin",
+  "text": "Why? What does the sign say?"
+ },
+ {
+  "id": "1.8.1/thanks.0",
+  "speaker": "Cousin",
+  "text": "All right, thank you."
+ },
+ {
+  "id": "1.8.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Your cousin is standing too close to the platform edge. What would you say?"
+ },
+ {
+  "id": "1.8.3.shots.0/0",
+  "speaker": "Cousin",
+  "text": "Thank you for helping me understand the signs."
+ },
+ {
+  "id": "1.8.3.shots.0/1",
+  "speaker": "Narrator",
+  "text": "Signs tell us what to do. People also give us instructions and warnings."
+ },
+ {
+  "id": "1.8.3.shots.1/0",
+  "speaker": "PIC",
+  "text": "Can you bring the box of supplies from the entrance to your desk?"
+ },
+ {
+  "id": "word/clue",
+  "speaker": "Word",
+  "text": "clue"
+ },
+ {
+  "id": "word/language",
+  "speaker": "Word",
+  "text": "language"
+ },
+ {
+  "id": "word/flammable",
+  "speaker": "Word",
+  "text": "Flammable"
+ }
+]

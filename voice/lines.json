@@ -1,0 +1,356 @@
+[
+ {
+  "id": "1.1.1.shots.1/0",
+  "speaker": "PIC",
+  "text": "Good morning! Welcome. You must be new here.",
+  "devanagari": "गुड मॉर्निंग! वेलकम। यू मस्ट बी न्यू हियर।"
+ },
+ {
+  "id": "1.1.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Introduce yourself.",
+  "devanagari": "इंट्रोड्यूस योरसेल्फ़।"
+ },
+ {
+  "id": "1.1.2/askName.0",
+  "speaker": "PIC",
+  "text": "Sorry, what is your name?",
+  "devanagari": "सॉरी, व्हाट इज़ योर नेम?"
+ },
+ {
+  "id": "1.1.2/askJob.0",
+  "speaker": "PIC",
+  "text": "What will you be doing here?",
+  "devanagari": "व्हाट विल यू बी डूइंग हियर?"
+ },
+ {
+  "id": "1.1.3/intro.0",
+  "speaker": "PIC",
+  "text": "Here is your badge.",
+  "devanagari": "हियर इज़ योर बैज।"
+ },
+ {
+  "id": "1.1.3/intro.1",
+  "speaker": "Narrator",
+  "text": "You do not know their name yet. Ask.",
+  "devanagari": "यू डू नॉट नो देयर नेम येट। आस्क।"
+ },
+ {
+  "id": "1.1.3/reply.0",
+  "speaker": "PIC",
+  "text": "I am Sam. I look after this work area.",
+  "devanagari": "आई ऐम सैम। आई लुक आफ़्टर दिस वर्क एरिया।"
+ },
+ {
+  "id": "1.1.4/intro.0",
+  "speaker": "PIC",
+  "text": "Take a walk around the workplace. Take photos of any signs you see. Come back to me when you are done.",
+  "devanagari": "टेक अ वॉक अराउंड द वर्कप्लेस। टेक फ़ोटोज़ ऑफ़ एनी साइन्स यू सी। कम बैक टू मी व्हेन यू आर डन।"
+ },
+ {
+  "id": "1.2.1/intro.0",
+  "speaker": "Narrator",
+  "text": "Look around the workplace. Move the camera over a sign and take a photo. Make sure the whole sign is inside the frame.",
+  "devanagari": "लुक अराउंड द वर्कप्लेस। मूव द कैमरा ओवर अ साइन ऐंड टेक अ फ़ोटो। मेक श्योर द होल साइन इज़ इनसाइड द फ़्रेम।"
+ },
+ {
+  "id": "1.2.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Look for signs at the entrance.",
+  "devanagari": "लुक फ़ॉर साइन्स ऐट द एंट्रेंस।"
+ },
+ {
+  "id": "1.2.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Now look around the corridor.",
+  "devanagari": "नाउ लुक अराउंड द कॉरिडोर।"
+ },
+ {
+  "id": "1.2.4/intro.0",
+  "speaker": "Narrator",
+  "text": "Look for signs in the pantry.",
+  "devanagari": "लुक फ़ॉर साइन्स इन द पैंट्री।"
+ },
+ {
+  "id": "1.2.5/intro.0",
+  "speaker": "Narrator",
+  "text": "Look around the meeting room.",
+  "devanagari": "लुक अराउंड द मीटिंग रूम।"
+ },
+ {
+  "id": "1.2.6/guess.0",
+  "speaker": "Narrator",
+  "text": "How many signs did you photograph?",
+  "devanagari": "हाउ मेनी साइन्स डिड यू फ़ोटोग्राफ़?"
+ },
+ {
+  "id": "1.2.6/check.0",
+  "speaker": "Narrator",
+  "text": "Let us check.",
+  "devanagari": "लेट अस चेक।"
+ },
+ {
+  "id": "1.2.6/predict.0",
+  "speaker": "Narrator",
+  "text": "Why do you think workplaces have so many signs?",
+  "devanagari": "व्हाई डू यू थिंक वर्कप्लेसेज़ हैव सो मेनी साइन्स?"
+ },
+ {
+  "id": "1.3.1/intro.0",
+  "speaker": "Narrator",
+  "text": "You have seen many signs. Let us find out why workplaces need them. Read the paragraph quickly. Then look at the list of signs.",
+  "devanagari": "यू हैव सीन मेनी साइन्स। लेट अस फ़ाइंड आउट व्हाई वर्कप्लेसेज़ नीड देम। रीड द पैराग्राफ़ क्विकली। देन लुक ऐट द लिस्ट ऑफ़ साइन्स।"
+ },
+ {
+  "id": "1.3.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Use what you read to answer these questions.",
+  "devanagari": "यूज़ व्हाट यू रीड टू आन्सर दीज़ क्वेश्चन्स।"
+ },
+ {
+  "id": "1.3.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at each photograph. Drag it to the correct group.",
+  "devanagari": "लुक ऐट ईच फ़ोटोग्राफ़। ड्रैग इट टू द करेक्ट ग्रुप।"
+ },
+ {
+  "id": "1.3.4a/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the signs in each group. Choose their colour, shape and meaning.",
+  "devanagari": "लुक ऐट द साइन्स इन ईच ग्रुप। चूज़ देयर कलर, शेप ऐंड मीनिंग।"
+ },
+ {
+  "id": "1.3.4b/intro.0",
+  "speaker": "Narrator",
+  "text": "It’s time for a challenge! Can you repair all five signs? Look carefully and choose the correct option.",
+  "devanagari": "इट्स टाइम फ़ॉर अ चैलेंज! कैन यू रिपेयर ऑल फ़ाइव साइन्स? लुक केयरफ़ुली ऐंड चूज़ द करेक्ट ऑप्शन।"
+ },
+ {
+  "id": "1.3.4c/intro.0",
+  "speaker": "Narrator",
+  "text": "You don’t always need to read the words to understand a sign. Look at its colour, shape and picture. Together, they help you understand its message.",
+  "devanagari": "यू डोन्ट ऑलवेज़ नीड टू रीड द वर्ड्स टू अंडरस्टैंड अ साइन। लुक ऐट इट्स कलर, शेप ऐंड पिक्चर। टुगेदर, दे हेल्प यू अंडरस्टैंड इट्स मैसेज।"
+ },
+ {
+  "id": "1.3.5a/intro.0",
+  "speaker": "Narrator",
+  "text": "You have made a code card. Read about the colours and shapes of safety signs to check it.",
+  "devanagari": "यू हैव मेड अ कोड कार्ड। रीड अबाउट द कलर्स ऐंड शेप्स ऑफ़ सेफ़्टी साइन्स टू चेक इट।"
+ },
+ {
+  "id": "1.3.5b/q1.0",
+  "speaker": "Narrator",
+  "text": "Both signs use red. Do they mean the same thing?",
+  "devanagari": "बोथ साइन्स यूज़ रेड। डू दे मीन द सेम थिंग?"
+ },
+ {
+  "id": "1.3.5b/q2.0",
+  "speaker": "Narrator",
+  "text": "Now look at this new sign. How can you work out what to do without reading its words?",
+  "devanagari": "नाउ लुक ऐट दिस न्यू साइन। हाउ कैन यू वर्क आउट व्हाट टू डू विदाउट रीडिंग इट्स वर्ड्स?"
+ },
+ {
+  "id": "1.4.1/intro.0",
+  "speaker": "Narrator",
+  "text": "The sign maker has sent three new signs. Some have mistakes. Look at each sign, check its message and fix it if needed.",
+  "devanagari": "द साइन मेकर हैज़ सेंट थ्री न्यू साइन्स। सम हैव मिस्टेक्स। लुक ऐट ईच साइन, चेक इट्स मैसेज ऐंड फ़िक्स इट इफ़ नीडेड।"
+ },
+ {
+  "id": "1.4.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the sign. Do its colour and shape match the message?",
+  "devanagari": "लुक ऐट द साइन। डू इट्स कलर ऐंड शेप मैच द मैसेज?"
+ },
+ {
+  "id": "1.4.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Check the next sign. Does it warn you about possible danger?",
+  "devanagari": "चेक द नेक्स्ट साइन। डज़ इट वॉर्न यू अबाउट पॉसिबल डेंजर?"
+ },
+ {
+  "id": "1.4.4/intro.0",
+  "speaker": "Narrator",
+  "text": "Does this sign need fixing, or is it already correct?",
+  "devanagari": "डज़ दिस साइन नीड फ़िक्सिंग, ऑर इज़ इट ऑलरेडी करेक्ट?"
+ },
+ {
+  "id": "1.4.5/intro.0",
+  "speaker": "Narrator",
+  "text": "Well done! You have checked all three signs. Their colours, shapes and pictures now match their messages.",
+  "devanagari": "वेल डन! यू हैव चेक्ड ऑल थ्री साइन्स। देयर कलर्स, शेप्स ऐंड पिक्चर्स नाउ मैच देयर मैसेजेज़।"
+ },
+ {
+  "id": "1.5.1/intro.0",
+  "speaker": "Narrator",
+  "text": "Why do signs use pictures instead of only words? Think about it and read the passage.",
+  "devanagari": "व्हाई डू साइन्स यूज़ पिक्चर्स इंस्टेड ऑफ़ ओनली वर्ड्स? थिंक अबाउट इट ऐंड रीड द पैसेज।"
+ },
+ {
+  "id": "1.5.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Find and highlight the sentence that explains why signs use pictures.",
+  "devanagari": "फ़ाइंड ऐंड हाइलाइट द सेंटेंस दैट एक्सप्लेन्स व्हाई साइन्स यूज़ पिक्चर्स।"
+ },
+ {
+  "id": "1.5.3/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the table. Which colour has two different meanings?",
+  "devanagari": "लुक ऐट द टेबल। व्हिच कलर हैज़ टू डिफ़रेंट मीनिंग्स?"
+ },
+ {
+  "id": "1.5.4/intro.0",
+  "speaker": "Cousin",
+  "text": "I am coming to see you on Saturday. I cannot read English signs. How will I understand them?",
+  "devanagari": "आई ऐम कमिंग टू सी यू ऑन सैटरडे। आई कैनॉट रीड इंग्लिश साइन्स। हाउ विल आई अंडरस्टैंड देम?"
+ },
+ {
+  "id": "1.5.4/intro.1",
+  "speaker": "Narrator",
+  "text": "Reply to your cousin in one sentence.",
+  "devanagari": "रिप्लाई टू योर कज़िन इन वन सेंटेंस।"
+ },
+ {
+  "id": "1.5.4/thanks.0",
+  "speaker": "Cousin",
+  "text": "Thank you!",
+  "devanagari": "थैंक यू!"
+ },
+ {
+  "id": "1.6.1/intro.0",
+  "speaker": "Narrator",
+  "text": "You want to go outside. Read the signs carefully. Which sign shows you the way out?",
+  "devanagari": "यू वॉन्ट टू गो आउटसाइड। रीड द साइन्स केयरफ़ुली। व्हिच साइन शोज़ यू द वे आउट?"
+ },
+ {
+  "id": "1.6.2/intro.0",
+  "speaker": "Narrator",
+  "text": "You need to put this box down. Where should you put it?",
+  "devanagari": "यू नीड टू पुट दिस बॉक्स डाउन। व्हेयर शुड यू पुट इट?"
+ },
+ {
+  "id": "1.6.3/intro.0",
+  "speaker": "Narrator",
+  "text": "The floor looks dry, but there is a warning sign. What should you do?",
+  "devanagari": "द फ़्लोर लुक्स ड्राई, बट देयर इज़ अ वॉर्निंग साइन। व्हाट शुड यू डू?"
+ },
+ {
+  "id": "1.6.4/intro.0",
+  "speaker": "Narrator",
+  "text": "You have not seen this sign before. Look at its colour, shape and picture. What do you think it means?",
+  "devanagari": "यू हैव नॉट सीन दिस साइन बिफ़ोर। लुक ऐट इट्स कलर, शेप ऐंड पिक्चर। व्हाट डू यू थिंक इट मीन्स?"
+ },
+ {
+  "id": "1.6.5/intro.0",
+  "speaker": "Narrator",
+  "text": "Look at the picture, the word and the place. What do you think ‘flammable’ means?",
+  "devanagari": "लुक ऐट द पिक्चर, द वर्ड ऐंड द प्लेस। व्हाट डू यू थिंक फ़्लैमेबल मीन्स?"
+ },
+ {
+  "id": "1.7.1.shots.0/0",
+  "speaker": "PIC",
+  "text": "You are back! How was your walk? What did you see?",
+  "devanagari": "यू आर बैक! हाउ वॉज़ योर वॉक? व्हाट डिड यू सी?"
+ },
+ {
+  "id": "1.7.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Tell the person in charge about two things you saw and where you saw them.",
+  "devanagari": "टेल द पर्सन इन चार्ज अबाउट टू थिंग्स यू सॉ ऐंड व्हेयर यू सॉ देम।"
+ },
+ {
+  "id": "1.7.3/where.0",
+  "speaker": "PIC",
+  "text": "Where was that?",
+  "devanagari": "व्हेयर वॉज़ दैट?"
+ },
+ {
+  "id": "1.7.3/more.0",
+  "speaker": "PIC",
+  "text": "Good. Anything else?",
+  "devanagari": "गुड। एनीथिंग एल्स?"
+ },
+ {
+  "id": "1.7.3/model.0",
+  "speaker": "PIC",
+  "text": "I saw a first-aid box in the pantry and a fire exit in the meeting room.",
+  "devanagari": "आई सॉ अ फ़र्स्ट एड बॉक्स इन द पैंट्री ऐंड अ फ़ायर एग्ज़िट इन द मीटिंग रूम।"
+ },
+ {
+  "id": "1.8.1/introDirect.0",
+  "speaker": "Narrator",
+  "text": "Saturday. Your cousin is visiting. They cannot read English signs. You meet them at the railway station.",
+  "devanagari": "सैटरडे। योर कज़िन इज़ विज़िटिंग। दे कैनॉट रीड इंग्लिश साइन्स। यू मीट देम ऐट द रेलवे स्टेशन।"
+ },
+ {
+  "id": "1.8.1/intro.0",
+  "speaker": "Narrator",
+  "text": "You are at the railway station with your cousin.",
+  "devanagari": "यू आर ऐट द रेलवे स्टेशन विद योर कज़िन।"
+ },
+ {
+  "id": "1.8.1/intro.1",
+  "speaker": "Cousin",
+  "text": "We can go this way. It is quicker!",
+  "devanagari": "वी कैन गो दिस वे। इट इज़ क्विकर!"
+ },
+ {
+  "id": "1.8.1/intro.2",
+  "speaker": "Narrator",
+  "text": "Stop your cousin and explain what the sign means.",
+  "devanagari": "स्टॉप योर कज़िन ऐंड एक्सप्लेन व्हाट द साइन मीन्स।"
+ },
+ {
+  "id": "1.8.1/why.0",
+  "speaker": "Cousin",
+  "text": "Why? What does the sign say?",
+  "devanagari": "व्हाई? व्हाट डज़ द साइन से?"
+ },
+ {
+  "id": "1.8.1/thanks.0",
+  "speaker": "Cousin",
+  "text": "All right, thank you.",
+  "devanagari": "ऑल राइट, थैंक यू।"
+ },
+ {
+  "id": "1.8.2/intro.0",
+  "speaker": "Narrator",
+  "text": "Your cousin is standing too close to the platform edge. What would you say?",
+  "devanagari": "योर कज़िन इज़ स्टैंडिंग टू क्लोस टू द प्लैटफ़ॉर्म एज। व्हाट वुड यू से?"
+ },
+ {
+  "id": "1.8.3.shots.0/0",
+  "speaker": "Cousin",
+  "text": "Thank you for helping me understand the signs.",
+  "devanagari": "थैंक यू फ़ॉर हेल्पिंग मी अंडरस्टैंड द साइन्स।"
+ },
+ {
+  "id": "1.8.3.shots.0/1",
+  "speaker": "Narrator",
+  "text": "Signs tell us what to do. People also give us instructions and warnings.",
+  "devanagari": "साइन्स टेल अस व्हाट टू डू। पीपल ऑलसो गिव अस इंस्ट्रक्शन्स ऐंड वॉर्निंग्स।"
+ },
+ {
+  "id": "1.8.3.shots.1/0",
+  "speaker": "PIC",
+  "text": "Can you bring the box of supplies from the entrance to your desk?",
+  "devanagari": "कैन यू ब्रिंग द बॉक्स ऑफ़ सप्लाइज़ फ़्रॉम द एंट्रेंस टू योर डेस्क?"
+ },
+ {
+  "id": "word/clue",
+  "speaker": "Word",
+  "text": "clue",
+  "devanagari": "क्लू।"
+ },
+ {
+  "id": "word/language",
+  "speaker": "Word",
+  "text": "language",
+  "devanagari": "लैंग्वेज।"
+ },
+ {
+  "id": "word/flammable",
+  "speaker": "Word",
+  "text": "Flammable",
+  "devanagari": "फ़्लैमेबल।"
+ }
+]
